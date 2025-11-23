@@ -16,15 +16,17 @@ class DashboardController extends Controller
     public function store(Request $request)
     {
         $request->validate([
+            'title'   => 'required|string|max:255',
             'caption' => 'required|string|max:255',
-            'photo' => 'required|image|max:5120',
+            'photo'   => 'required|image|max:5120',
         ]);
 
         $filename = $request->photo->store('galeri', 'public');
 
         Photo::create([
             'filename' => $filename,
-            'caption' => $request->caption,
+            'title'    => $request->title,
+            'caption'  => $request->caption,
         ]);
 
         return back()->with('success', 'Foto berhasil diupload!');
@@ -38,4 +40,11 @@ class DashboardController extends Controller
 
         return back()->with('success', 'Foto berhasil dihapus!');
     }
+
+    public function show($id)
+{
+    $photo = Photo::findOrFail($id);
+    return view('galeri_show', compact('photo'));
+}
+
 }

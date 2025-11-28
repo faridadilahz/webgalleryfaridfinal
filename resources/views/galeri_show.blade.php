@@ -99,7 +99,7 @@
 
                     <!-- TANGGAL UPLOAD -->
                     <p class="detail-date">
-                        Diunggah pada {{ $photo->created_at->format('d M Y, H:i') }}
+                        Diunggah pada {{ $photo->created_at->format('d M Y') }}
                         @if ($photo->updated_at != $photo->created_at)
                             <span style="color:#0d6efd; font-weight:600;">(Diedit)</span>
                         @endif

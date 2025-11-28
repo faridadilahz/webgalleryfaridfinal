@@ -44,7 +44,22 @@ class DashboardController extends Controller
     public function show($id)
 {
     $photo = Photo::findOrFail($id);
+
+    // Jika request meminta JSON → kirim data API
+    if (request()->wantsJson()) {
+        return response()->json([
+            'id' => $photo->id,
+            'title' => $photo->title,
+            'caption' => $photo->caption,
+            'filename' => asset('storage/' . $photo->filename),
+            'created_at' => $photo->created_at,
+            'updated_at' => $photo->updated_at,
+        ]);
+    }
+
+    // Jika bukan minta JSON → tampilkan halaman HTML
     return view('galeri_show', compact('photo'));
 }
+
 
 }

@@ -45,7 +45,7 @@
             padding: 40px 0;
             background:
                 linear-gradient(rgba(0, 0, 0, 0.64), rgba(0, 0, 0, 0.64)),
-                url('/img/smkn4bogor.jpg');
+                url('/img/gerbangsmkn4bogor.jpg');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
@@ -268,7 +268,7 @@
                 <div class="p-4 card text-center">
                     <div class="major-icon mb-3">🌐</div>
                     <h5 class="fw-bold">TKJ</h5>
-                    <p style="font-size: 19px;">Teknik Komputer & Jaringan.</p>
+                    <p style="font-size: 19px;">Teknik Komputer dan Jaringan.</p>
                 </div>
             </div>
             <div class="col-md-3">
@@ -281,8 +281,8 @@
             <div class="col-md-3">
                 <div class="p-4 card text-center">
                     <div class="major-icon mb-3">🛠️💥</div>
-                    <h5 class="fw-bold">TP</h5>
-                    <p style="font-size: 19px;">Teknik Pengelasan.</p>
+                    <h5 class="fw-bold">TPFL</h5>
+                    <p style="font-size: 19px;">Teknik Pengelasan dan Fabrikasi Logam.</p>
                 </div>
             </div>
 
@@ -298,25 +298,25 @@
                 <div class="col-md-3">
                     <div class="card p-3">
                         <h1>💻</h1>
-                        <p style="font-size: 19px;" class="fw-bold mt-2">Lab Komputer</p>
+                        <p style="font-size: 24px;" class="fw-bold mt-2">Lab Komputer</p>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="card p-3">
                         <h1>🔧</h1>
-                        <p style="font-size: 19px;" class="fw-bold mt-2">Bengkel Otomotif</p>
+                        <p style="font-size: 24px;" class="fw-bold mt-2">Bengkel Otomotif</p>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="card p-3">
                         <h1>🛠️</h1>
-                        <p style="font-size: 19px;" class="fw-bold mt-2">Bengkel Las</p>
+                        <p style="font-size: 24px;" class="fw-bold mt-2">Bengkel Las</p>
                     </div>
                 </div>
                 <div class="col-md-3">
                     <div class="card p-3">
                         <h1>🕌</h1>
-                        <p style="font-size: 19px;" class="fw-bold mt-2">Masjid</p>
+                        <p style="font-size: 24px;" class="fw-bold mt-2">Masjid</p>
                     </div>
                 </div>
             </div>
@@ -368,7 +368,7 @@
             <h2 class="fw-bold mb-4">Lokasi SMK Negeri 4 Bogor</h2>
             <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3963.049882521683!2d106.82211897362423!3d-6.6407280649147875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69c8b16ee07ef5%3A0x14ab253dd267de49!2sSMK%20Negeri%204%20Bogor%20(Nebrazka)!5e0!3m2!1sid!2sid!4v1763884068673!5m2!1sid!2sid"
-                width="100%" height="400" style="border:0; border-radius: 12px;" allowfullscreen=""
+                width="100%" height="400" style="border:0; border-radius: 12px; margin-bottom:24px;" allowfullscreen=""
                 loading="lazy"></iframe>
         </div>
     </section>
@@ -417,7 +417,7 @@
                                 </li>
                                 <li><a href="https://youtube.com/@smknegeri4bogor905?si=cNDisDjQRuR8BtCh">YouTube</a>
                                 </li>
-                                <li><a href="#">Facebook</a></li>
+                                <li><a href="https://web.facebook.com/p/SMK-NEGERI-4-KOTA-BOGOR-100054636630766/?locale=id_ID&_rdc=1&_rdr#">Facebook</a></li>
                             </ul>
                         </div>
 
